@@ -1,0 +1,14 @@
+File: practical07.sh
+Experiment 7 - Version Control Using Git
+Topic: Repository Initialization, Staging, Committing, Diff & Commit History
+
+Aim:
+My aim in this practical was to set up a local Git repository, track changes in a file through the working directory and staging area, and inspect commit history.
+
+What I Did:
+1. I checked the installed Git version with git --version, created a git-practical folder, and initialized a repository using git init.
+2. I created README.md, checked untracked status with git status, moved the file to the staging area with git add README.md, and recorded my first snapshot using git commit -m "Initial commit".
+3. After appending a new line to README.md, I ran git diff to inspect the unstaged line changes, staged the file again, made a second commit, and checked the history using git log --oneline.
+
+What I Learned:
+Git tracks changes in three stages—working directory, staging area (git add), and repository history (git commit)—and git diff lets us review edits before committing them.

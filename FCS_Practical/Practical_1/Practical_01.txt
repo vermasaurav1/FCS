@@ -1,0 +1,15 @@
+File: practical01.c (with Makefile and practical01.sh)
+Experiment 1 - Linux Configuration, GCC Compilation, Timestamps & Makefile
+Topic: Installing Build Tools, Compiling C Programs, File Timestamps & GNU Make
+
+Aim:
+In this practical, I set up the C development tools on Ubuntu Linux, compiled and ran a basic C program, checked file timestamps, and automated compilation using a Makefile.
+
+What I Did:
+1. I updated the package list with sudo apt update and installed the build-essential package so I had gcc and make ready, then verified both versions using gcc --version and make --version.
+2. I created a working folder (~/FCS_Practicals), wrote a simple C program (practical01.c) using Nano, compiled it with gcc practical01.c -o practical01, and ran ./practical01.
+3. I created an empty file sample.txt with touch, viewed its access (atime), modification (mtime), and change (ctime) timestamps using stat sample.txt, and modified specific timestamps using touch -a -t and touch -m -t.
+4. Finally, I wrote a Makefile rule to compile the C source file automatically whenever I run the make command.
+
+What I Learned:
+Ubuntu uses build-essential to install GCC and Make together, stat lets us inspect exact file timestamps, and a Makefile saves us from retyping long gcc commands every time we edit code.

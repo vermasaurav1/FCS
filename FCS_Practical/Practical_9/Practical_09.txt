@@ -1,0 +1,15 @@
+File: practical09.sh
+Experiment 9 - GitHub Repository Creation & Local/Remote Synchronization
+Topic: Remote Origins, git push & git pull
+
+Aim:
+I practiced connecting a local Git repository to a remote GitHub repository and synchronizing commits back and forth using git push and git pull.
+
+What I Did:
+1. I created a new empty repository on GitHub and initialized a local Git repo with a README.md file and an initial commit.
+2. I renamed my default branch to main using git branch -M main and linked the remote GitHub URL as origin using git remote add origin.
+3. I verified the remote URL with git remote -v and uploaded my local commits using git push -u origin main.
+4. Finally, I committed an update locally, pushed it to GitHub, and practiced fetching remote updates with git pull origin main.
+
+What I Learned:
+origin is the standard alias for a remote GitHub repository, git push uploads local commits to GitHub, and git pull downloads and merges remote updates back into the local branch.

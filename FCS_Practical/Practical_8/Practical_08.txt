@@ -1,0 +1,15 @@
+File: practical08.sh
+Experiment 8 - Linux File Management, Searching, Pipes & Command Help
+Topic: Nested Folders, grep, find, Pipes (|) & Command Documentation
+
+Aim:
+In this lab, I combined file manipulation commands with text searching (grep), file searching (find), and pipes (|) to manage files efficiently from the Linux command line.
+
+What I Did:
+1. I created command_lab/docs in one step using mkdir -p, created two files (first.txt and second.txt) with touch, and wrote text into first.txt.
+2. I copied first.txt into docs/copy.txt, renamed second.txt to renamed.txt, and verified permissions and hidden entries with ls -la.
+3. I searched for the word "System" inside first.txt using grep, listed all files recursively using find . -type f, and piped cat output into grep using cat first.txt | grep "Lab".
+4. I also checked command options with ls --help and man grep.
+
+What I Learned:
+The pipe operator (|) connects the output of one command directly into the input of another, and grep and find make locating text and files across nested folders very fast.

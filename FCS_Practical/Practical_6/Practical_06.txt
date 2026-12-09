@@ -1,0 +1,14 @@
+File: practical06.c (and practical06.sh)
+Experiment 6 - Linux Memory Management & Dynamic Allocation (malloc / free)
+Topic: Inspecting System Memory & Heap Allocation in C
+
+Aim:
+In this practical, I inspected Linux memory statistics using terminal commands and wrote a C program to allocate and release heap memory dynamically using malloc() and free().
+
+What I Did:
+1. In the terminal, I checked system RAM with free -h, monitored memory/CPU stats with vmstat 1 5, viewed /proc/meminfo, and listed top memory-consuming processes with ps aux --sort=-%mem | head.
+2. In practical06.c, I allocated space for 5 integers using malloc(n * sizeof(int)) and verified that the returned pointer was not NULL.
+3. I stored multiples of 10 (10 to 50) in the allocated array, printed them, and released the memory back to the OS using free(arr).
+
+What I Learned:
+Linux exposes live memory stats through free and /proc/meminfo, and in C we should always check malloc() for NULL and call free() once we are done using dynamic memory.

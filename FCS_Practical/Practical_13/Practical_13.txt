@@ -1,0 +1,14 @@
+File: practical13.sh
+Experiment 13 - System Performance Monitoring (top, htop, vmstat, iostat & free)
+Topic: Analyzing CPU, Memory, Process & Disk I/O Metrics in Linux
+
+Aim:
+In this final practical, I monitored live CPU utilization, memory usage, running processes, and disk I/O statistics in Ubuntu using Linux performance tools.
+
+What I Did:
+1. I inspected live processes and CPU usage with top and listed the top CPU-consuming processes using ps aux --sort=-%cpu | head.
+2. I checked RAM and swap usage using free -h and cat /proc/meminfo | head -15, and monitored process and virtual memory activity over 5 intervals with vmstat 1 5.
+3. I checked filesystem disk usage with df -h, checked my home folder size with du -sh ~, installed the sysstat package, and monitored disk I/O throughput using iostat -xz 1 3.
+
+What I Learned:
+Different monitoring tools focus on different bottlenecks—top/ps track CPU-heavy processes, free/vmstat track memory and paging, and df/du/iostat track disk space and I/O load.

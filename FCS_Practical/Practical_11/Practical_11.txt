@@ -1,0 +1,14 @@
+File: practical11.sh
+Experiment 11 - Configuring a Virtual Machine & SSH Operations
+Topic: VM Setup, OpenSSH Server, Key Permissions & Remote Linux Commands
+
+Aim:
+In this practical, I configured an Ubuntu virtual machine, set up SSH access, and ran basic Linux administration commands inside the remote session.
+
+What I Did:
+1. I configured an Ubuntu 26.04 virtual machine with allocated RAM, virtual CPU cores, and virtual disk storage.
+2. Inside Ubuntu, I updated packages, installed openssh-server, checked its status with sudo systemctl status ssh, and connected via SSH (ssh localhost / ssh -i key.pem user@ip after setting chmod 400 on private keys).
+3. Once logged in over SSH, I verified the environment using whoami, hostname, uname -a, pwd, ls -la, free -h, and df -h, then closed the session with exit.
+
+What I Learned:
+SSH provides encrypted terminal access to remote or cloud virtual machines, and private key files must have restricted permissions (chmod 400) before SSH allows using them.

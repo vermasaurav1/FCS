@@ -1,0 +1,15 @@
+File: practical03.sh
+Experiment 3 - Directory Commands (cd, pwd, mkdir & rmdir)
+Topic: Creating, Navigating & Removing Directories in Linux
+
+Aim:
+In this experiment, I practiced creating nested directories, moving between parent and child folders, checking my current directory path, and removing empty directories.
+
+What I Did:
+1. Starting from my home directory (~), I checked my full path with pwd and created LabDirectory using mkdir.
+2. I entered LabDirectory with cd, created InnerDirectory inside it, moved inside InnerDirectory, and checked pwd at each level to see the updated path.
+3. I moved one level back using cd .. and returned to my home folder using cd ~.
+4. Finally, I removed InnerDirectory first and then LabDirectory using rmdir.
+
+What I Learned:
+cd .. moves one directory up, cd ~ jumps straight back to the home folder, and rmdir only deletes empty directories—so inner folders must be removed before their parent folder.

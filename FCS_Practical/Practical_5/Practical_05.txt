@@ -1,0 +1,14 @@
+File: practical05.c
+Experiment 5 - Process Creation & Management using fork(), exec() & wait()
+Topic: Linux Process Control System Calls (<unistd.h>, <sys/wait.h>)
+
+Aim:
+I wrote and ran a C program in Ubuntu to create a child process using fork(), replace the child's program with the date command using execlp(), and synchronize the parent using waitpid().
+
+What I Did:
+1. I called fork() to split execution into a parent process and a child process.
+2. Inside the child branch (pid == 0), I printed the child's process ID with getpid() and its parent's ID with getppid(), then called execlp("date", "date", (char *)NULL) to execute the Linux date utility.
+3. Inside the parent branch (pid > 0), I printed both the parent PID and child PID, and called waitpid(pid, &status, 0) so the parent waited until the child finished before printing the completion message.
+
+What I Learned:
+fork() returns 0 in the child process and the child's PID in the parent process, exec() replaces the child's memory image with another program, and waitpid() prevents the parent from finishing before its child.

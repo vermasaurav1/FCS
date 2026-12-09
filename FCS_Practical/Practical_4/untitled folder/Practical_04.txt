@@ -1,0 +1,15 @@
+File: practical04.sh
+Experiment 4 - Basic and User-Status Linux Commands
+Topic: User Identity, System Info, Date/Time, Memory/Disk Check & Manual Pages
+
+Aim:
+I ran user-status and system-information commands in Ubuntu to inspect my user account, kernel details, uptime, memory, disk usage, and built-in command manuals.
+
+What I Did:
+1. I checked my current login username using whoami, my user ID and group memberships using id, and my machine's host name and kernel version using hostname and uname -a.
+2. I checked the current system date and time with date and saw how long the system had been running using uptime.
+3. I inspected available RAM and disk space in human-readable units (GB/MB) using free -h and df -h.
+4. I checked command help using sudo --help, opened manual pages with man date (exiting with q), and viewed my recent terminal commands using history.
+
+What I Learned:
+Commands like free -h, df -h, and uname -a give a quick snapshot of system health and OS details, while man and --help explain any command's options right inside the terminal.

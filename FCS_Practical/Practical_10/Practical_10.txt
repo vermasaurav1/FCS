@@ -1,0 +1,14 @@
+File: practical10.sh
+Experiment 10 - Cloud Computing Concepts, Service Models & Deployment Models
+Topic: IaaS, PaaS, SaaS & Public/Private/Hybrid/Community Cloud Models
+
+Aim:
+My aim in this practical was to study cloud computing fundamentals, compare the three main service models (IaaS, PaaS, SaaS), and identify real-world deployment models.
+
+What I Did:
+1. I explored cloud compute, storage, and application-platform categories on a cloud provider console without launching paid instances.
+2. I categorized services based on who manages the infrastructure, runtime, and application: IaaS (virtual machines where the user manages the OS), PaaS (managed platforms where the developer only deploys code), and SaaS (complete web applications like Gmail or Google Docs).
+3. I also compared the four deployment models—Public, Private, Hybrid, and Community cloud—and recorded their use cases.
+
+What I Learned:
+As we move from IaaS to PaaS to SaaS, the cloud provider manages more of the underlying stack while the user focuses more on applications and data.

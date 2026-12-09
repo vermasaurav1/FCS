@@ -1,0 +1,15 @@
+File: practical02.sh
+Experiment 2 - Basic Linux Commands (ls, cp, mv, rm, cat & less)
+Topic: File Listing, Copying, Renaming, Viewing & Deleting in Linux
+
+Aim:
+My goal in this practical was to practice basic file operations in the Ubuntu terminal—listing files, making copies, renaming them, reading their contents, and deleting unwanted files.
+
+What I Did:
+1. I moved into ~/FCS_Practicals using cd, checked my path with pwd, and listed files using ls, ls -l (detailed permissions/sizes), and ls -a (including hidden files starting with a dot).
+2. I created notes.txt using echo with output redirection (>), copied it to notes_backup.txt using cp, and renamed that copy to backup.txt using mv.
+3. I read the file contents directly in the terminal using cat notes.txt and tested viewing it page-by-page using less notes.txt.
+4. Finally, I removed the extra backup.txt file with rm and verified with ls that it was deleted.
+
+What I Learned:
+Linux commands are case-sensitive, mv handles both moving and renaming files, and rm permanently deletes files without sending them to a recycle bin.

@@ -1,0 +1,14 @@
+File: practical12.sh
+Experiment 12 - Virtualization and Virtual Machines
+Topic: Type 1 vs. Type 2 Hypervisors, Oracle VirtualBox & Guest OS Setup
+
+Aim:
+I set up and booted an Ubuntu guest operating system inside Oracle VirtualBox to understand how virtualization runs isolated virtual machines on a host computer.
+
+What I Did:
+1. In Oracle VirtualBox (a Type 2 hypervisor running on Windows), I created a new VM, allocated base memory (RAM), virtual processors, and a virtual hard disk (.vdi), and attached the Ubuntu ISO image.
+2. I installed Ubuntu, booted into the guest operating system, and verified the virtual hardware resources using uname -a, free -h, and df -h.
+3. I observed how the guest Ubuntu OS runs completely isolated from my Windows host OS while sharing physical CPU, RAM, and network hardware through the hypervisor.
+
+What I Learned:
+Virtualization lets multiple isolated operating systems share one physical machine safely, and Type 2 hypervisors like VirtualBox run on top of an existing host OS.

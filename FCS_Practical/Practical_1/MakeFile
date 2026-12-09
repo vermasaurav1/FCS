@@ -1,0 +1,10 @@
+CC = gcc
+CFLAGS = -Wall
+
+all: practical01
+
+practical01: practical01.c
+	$(CC) $(CFLAGS) practical01.c -o practical01
+
+clean:
+	rm -f practical01
